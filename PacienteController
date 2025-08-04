@@ -1,0 +1,29 @@
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.*;
+
+@Controller
+public class PacienteController {
+
+    @Autowired
+    private PacienteRepository pacienteRepository;
+
+    @GetMapping("/")
+    public String exibirCadastroForm(Model model) {
+        model.addAttribute("paciente", new Paciente("", 0, 0, 0, "", "", ""));
+        return "index";
+    }
+
+    @PostMapping("/cadastrar")
+    public String cadastrarPaciente(@ModelAttribute Paciente paciente) {
+        pacienteRepository.save(paciente);
+        return "redirect:/";
+    }
+
+    @GetMapping("/pacientes")
+    public String listarPacientes(Model model) {
+        model.addAttribute("pacientes", pacienteRepository.findAll());
+        return "pacientes";
+    }
+}

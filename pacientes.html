@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Pacientes</title>
+</head>
+<body>
+    <h1>Lista de Pacientes</h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Idade</th>
+                <th>Peso</th>
+                <th>Altura</th>
+                <th>IMC</th>
+                <th>Classificação</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr th:each="paciente : ${pacientes}">
+                <td th:text="${paciente.nome}"></td>
+                <td th:text="${paciente.idade}"></td>
+                <td th:text="${paciente.peso}"></td>
+                <td th:text="${paciente.altura}"></td>
+                <td th:text="${paciente.imc}"></td>
+                <td th:text="${paciente.classificacao}"></td>
+            </tr>
+        </tbody>
+    </table>
+    <a href="/">Cadastrar Novo Paciente</a>
+</body>
+</html>
+

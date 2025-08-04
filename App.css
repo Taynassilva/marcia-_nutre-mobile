@@ -1,0 +1,164 @@
+/* Estilos globais */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f7fb;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  overflow: auto;
+}
+
+/* Estilo principal do aplicativo */
+.App {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 800px;
+  padding: 40px;
+  box-sizing: border-box;
+  margin-top: 50px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Cabeçalho */
+h1 {
+  font-size: 2.4em;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #27ae60;
+  font-size: 1.8em;
+  font-weight: 600;
+  margin-bottom: 25px;
+  margin-top: 0;
+}
+
+/* Formulário */
+form {
+  display: grid;
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+/* Label */
+label {
+  font-size: 1.1em;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+/* Estilo para os campos de entrada */
+input[type="text"], input[type="number"], input[type="email"], input[type="tel"] {
+  padding: 15px;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  font-size: 1.1em;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+/* Efeito de foco nos campos de entrada */
+input[type="text"]:focus, input[type="number"]:focus, input[type="email"]:focus, input[type="tel"]:focus {
+  border-color: #27ae60;
+  outline: none;
+}
+
+/* Estilo para placeholders */
+input::placeholder {
+  color: #bbb;
+  font-style: italic;
+}
+
+/* Botão de envio */
+button {
+  padding: 15px 30px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.3em;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #2ecc71;
+  transform: scale(1.05);
+}
+
+/* Tabela */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 40px;
+  font-size: 1.1em;
+}
+
+th, td {
+  padding: 14px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background-color: #ecf0f1;
+  color: #333;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Rodapé e link */
+footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 1.1em;
+  color: #333;
+}
+
+footer a {
+  color: #27ae60;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .App {
+    width: 95%;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+
+  h2 {
+    font-size: 1.5em;
+  }
+
+  input[type="text"], input[type="number"], input[type="email"], input[type="tel"], button {
+    font-size: 1em;
+    padding: 12px;
+  }
+}
